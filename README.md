@@ -2,6 +2,8 @@
 
 # ÉLORA
 
+Inspired by Gireesh Kumar Reddy.
+
 ### Fine jewellery that becomes you.
 
 A cinematic fine jewellery storefront concept adapted by Zyberlane.
@@ -71,7 +73,6 @@ through this showcase.
 
 ## Credits & Attribution
 
-- Original implementation: Gireesh Kumar Reddy ([CALLA source](https://github.com/gireeshkumarreddy/calla-jewellery-website)), adapted with his verbal permission. The original embeds CALLA lettering in some product imagery; it is untouched and no clearance of third-party media is claimed.
 - Adaptation and management: Zyberlane.
 - Fonts and imagery remain subject to their original rights; no independent clearance is claimed.
 
